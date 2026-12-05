@@ -99,8 +99,8 @@ Everything heavy runs on GitHub's free Linux machines. Tetragon needs a Linux ke
 | `pipeline.yml` | The full pipeline, plus a sandbox escape attempt. Pull requests never reach the signing job |
 | `ci.yml` | The app's tests, the judge's unit tests, and workflow linting with zizmor and actionlint |
 | `sensor-test.yml`, `sensor-build.yml` | The sensor's hooks, and a build where the sensor is stopped halfway |
-| `lab.yml` | The 19 attack-lab scenarios against their written-down expectations |
-| `gate-test.yml` | The Kyverno gate on kind, with 8 image cases |
+| `lab.yml` | The 22 attack-lab scenarios against their written-down expectations |
+| `gate-test.yml` | The Kyverno gate on kind, with 16 cases |
 | `cluster.yml` | The Terraform, then Argo CD, the gate and monitoring together on kind |
 | `measure.yml` | Build time, false alarms, evidence size and gate time |
 | `secrets.yml` | Every commit in the history, scanned with gitleaks |
@@ -125,7 +125,7 @@ To set up a real cluster on Azure, follow [`terraform/README.md`](terraform/READ
 | `release/` | The COPY-only release Dockerfile and a safe unpacker |
 | `gate/` | The Kyverno policy and its tests |
 | `lab/` | The attack-lab scenarios and their expected verdicts |
-| `measure/`, `results/` | The Week 10 measurements and their raw data |
+| `measure/`, `results/` | The measurements and their raw data |
 | `cluster/`, `deploy/`, `terraform/` | The real-cluster setup, what Argo CD deploys, and the Azure VM |
 | `site/` | The results page |
 | `docs/` | Weekly results, design decisions, the threat model and the journal |
