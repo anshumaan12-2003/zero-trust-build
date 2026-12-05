@@ -1,1 +1,1 @@
-ghcr.io/anshumaan12-2003/zero-trust-build-app@sha256:d5cd49a905893b013aaf5904ccf07260c7b3a6cfc2a2c9bc2ce49c08673a3a3a
+ghcr.io/anshumaan12-2003/zero-trust-build-app@sha256:85b98bfd9b6c9b6b274a9bff519f7b4a07d421f9a9ebe3647fa7845c0232efa2
